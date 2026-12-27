@@ -173,7 +173,7 @@ tailwind.config = { theme: { extend: {
     <div>
       <h2 id="cultureTitle" class="text-3xl font-extrabold tracking-tight sm:text-4xl">How we work</h2>
       <dl class="mt-8 divide-y divide-line border-y border-line">
-        <div class="py-5"><dt class="font-bold">Work from home</dt><dd class="mt-1 max-w-[56ch] text-mute">Both active roles operate remotely so you can focus without commute overhead.</dd></div>
+        <div class="py-5"><dt class="font-bold">Work from home</dt><dd class="mt-1 max-w-[56ch] text-mute">Active roles operate remotely so you can focus without commute overhead.</dd></div>
         <div class="py-5"><dt class="font-bold">Clear expectations</dt><dd class="mt-1 max-w-[56ch] text-mute">Experience ranges, employment type, and language requirements are listed upfront.</dd></div>
         <div class="py-5"><dt class="font-bold">Bilingual readiness</dt><dd class="mt-1 max-w-[56ch] text-mute">English is mandatory, with English or Bangla accepted as an additional language.</dd></div>
         <div class="py-5"><dt class="font-bold">Direct HR review</dt><dd class="mt-1 max-w-[56ch] text-mute">Applications go straight to our recruitment workflow and hr.cleardeskbd@gmail.com.</dd></div>
@@ -285,8 +285,8 @@ tailwind.config = { theme: { extend: {
 
 <script>
 /* ---------- DATA: edit roles here ----------
-   Active CLEARDESK roles: Customer Support Executive (Remote), Inside Sales Executive.
-   All previous roles are closed (open: false). */
+   Active CLEARDESK roles: Customer Support Executive (Remote), Inside Sales Executive, Virtual Assistant (Remote).
+   All other previous roles are closed (open: false). */
 const ROLES = [
   { id:'cs-exec', title:'Customer Support Executive (Remote)', dept:'Support', loc:'Remote', place:'Work from home', type:'Full-time',
     summary:'CLEARDESK BD • Customer Support Division. Apply with your updated CV or send it to hr.cleardeskbd@gmail.com.',
@@ -303,7 +303,12 @@ const ROLES = [
       reqs:['6 months to 1 year experience','Work from home','Mandatory language: English','Any additional language: English or Bangla']
     } },
   { id:'va', title:'Virtual Assistant (Remote)', dept:'Operations', loc:'Remote', place:'Anywhere', type:'Full-time',
-    summary:'This role is closed and no longer accepting applications.', comp:'', equity:false, open:false, shifts:false },
+    summary:'Remote full-time Virtual Assistant opening at CLEARDESK. Apply with your updated CV or send it to hr.cleardeskbd@gmail.com.',
+    comp:'Full Time • Remote', equity:false, open:true, shifts:false,
+    details:{
+      benefits:['Employment Type: Full Time','Work Mode: Remote / Work from home','Direct HR Email: hr.cleardeskbd@gmail.com'],
+      reqs:['6 months to 1 year experience','Work from home','Mandatory language: English','Any additional language: English or Bangla']
+    } },
   { id:'support', title:'Customer Support Agent', dept:'Support', loc:'Remote', place:'Anywhere', type:'Part-time or full-time',
     summary:'This role is closed and no longer accepting applications.', comp:'', equity:false, open:false, shifts:true },
   { id:'jr-exec', title:'Jr. Executive', dept:'Operations', loc:'Hybrid', place:'Dhaka', type:'Full-time',
